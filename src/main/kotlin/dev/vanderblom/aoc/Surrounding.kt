@@ -1,5 +1,7 @@
 package dev.vanderblom.aoc
 
+import dev.vanderblom.aoc.utils.withoutLast
+
 data class Surrounding(
     val index: Coord,
     val char: Char,

@@ -1,4 +1,4 @@
-package dev.vanderblom.aoc
+package dev.vanderblom.aoc.utils
 
 import java.math.BigInteger
 import java.nio.file.Path
@@ -24,6 +24,7 @@ fun readInput(name: String, year: Int): List<String> {
 fun String.md5() = BigInteger(1, MessageDigest.getInstance("MD5").digest(toByteArray()))
     .toString(16)
     .padStart(32, '0')
+
 fun String.withoutLast(n: Int) = this.substring(0, this.length - n)
 
 fun <T> T.showMe(prefix: String? = null, func: ((input: T) -> Any)? = null): T {
@@ -58,6 +59,7 @@ fun <T> List<T>.middle(): T {
     require(size % 2 == 1) { "List size must be odd to get the middle value" }
     return this[((lastIndex-1) / 2) + 1]
 }
+
 fun <T> List<T>.splitOnce(separator: T): Pair<List<T>, List<T>> {
     val splitIndex = indexOf(separator)
     return subList(0, splitIndex) to subList(splitIndex + 1, size)

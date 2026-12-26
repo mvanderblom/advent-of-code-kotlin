@@ -1,14 +1,14 @@
 package dev.vanderblom.aoc.y2024
 
 import dev.vanderblom.aoc.AbstractDay
-import dev.vanderblom.aoc.firstOrNullIndexed
-import dev.vanderblom.aoc.listAfter
-import dev.vanderblom.aoc.middle
-import dev.vanderblom.aoc.not
-import dev.vanderblom.aoc.showMe
-import dev.vanderblom.aoc.splitOnce
-import dev.vanderblom.aoc.splitValuesBy
-import dev.vanderblom.aoc.toBoolean
+import dev.vanderblom.aoc.utils.firstOrNullIndexed
+import dev.vanderblom.aoc.utils.listAfter
+import dev.vanderblom.aoc.utils.middle
+import dev.vanderblom.aoc.utils.not
+import dev.vanderblom.aoc.utils.showMe
+import dev.vanderblom.aoc.utils.splitOnce
+import dev.vanderblom.aoc.utils.splitValuesBy
+import dev.vanderblom.aoc.utils.toBoolean
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Order
 import org.junit.jupiter.api.Test

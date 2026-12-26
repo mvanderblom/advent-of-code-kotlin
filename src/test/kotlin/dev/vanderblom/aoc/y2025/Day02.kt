@@ -1,10 +1,10 @@
 package dev.vanderblom.aoc.y2025
 
 import dev.vanderblom.aoc.AbstractDay
-import dev.vanderblom.aoc.isEqual
-import dev.vanderblom.aoc.isEven
-import dev.vanderblom.aoc.splitInHalf
-import dev.vanderblom.aoc.toRange
+import dev.vanderblom.aoc.utils.isEqual
+import dev.vanderblom.aoc.utils.isEven
+import dev.vanderblom.aoc.utils.splitInHalf
+import dev.vanderblom.aoc.utils.toRange
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Order
 import org.junit.jupiter.api.Test

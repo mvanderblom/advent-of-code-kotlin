@@ -1,8 +1,8 @@
 package dev.vanderblom.aoc.y2024
 
 import dev.vanderblom.aoc.AbstractDay
-import dev.vanderblom.aoc.splitValuesBy
-import dev.vanderblom.aoc.withoutElementAt
+import dev.vanderblom.aoc.utils.splitValuesBy
+import dev.vanderblom.aoc.utils.withoutElementAt
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Order
 import org.junit.jupiter.api.Test

@@ -1,8 +1,6 @@
 package dev.vanderblom.aoc.y2025
 
 import dev.vanderblom.aoc.AbstractDay
-import dev.vanderblom.aoc.showMe
-import dev.vanderblom.aoc.toString
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Order
 import org.junit.jupiter.api.Test

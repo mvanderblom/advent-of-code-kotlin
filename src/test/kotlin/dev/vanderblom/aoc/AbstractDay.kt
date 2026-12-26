@@ -1,5 +1,7 @@
 package dev.vanderblom.aoc
 
+import dev.vanderblom.aoc.utils.readInput
+import dev.vanderblom.aoc.utils.toDayName
 import org.junit.jupiter.api.MethodOrderer
 import org.junit.jupiter.api.TestMethodOrder
 

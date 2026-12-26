@@ -4,10 +4,9 @@ package dev.vanderblom.aoc.y2024
 import dev.vanderblom.aoc.AbstractDay
 import dev.vanderblom.aoc.Coord
 import dev.vanderblom.aoc.DataGrid
-import dev.vanderblom.aoc.readInput
-import dev.vanderblom.aoc.splitOnce
 import dev.vanderblom.aoc.toMove
-
+import dev.vanderblom.aoc.utils.readInput
+import dev.vanderblom.aoc.utils.splitOnce
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Order
 import org.junit.jupiter.api.Test

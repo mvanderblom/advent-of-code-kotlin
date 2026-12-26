@@ -1,4 +1,4 @@
-package dev.vanderblom.aoc
+package dev.vanderblom.aoc.utils
 
 fun String.splitInHalf(): Pair<String, String> {
     require(length.isEven()) { "length must be even" }
@@ -7,6 +7,6 @@ fun String.splitInHalf(): Pair<String, String> {
 
 fun String.toRange(delimiter: String = "-") = this.split(delimiter)
     .map(String::toLong)
-    .let { (from, to) -> (from..to) }
+    .let { [from, to] -> (from..to) }
 
 fun String.toIntList() = toCharArray().map { it.digitToInt() }
