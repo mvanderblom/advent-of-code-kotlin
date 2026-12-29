@@ -9,6 +9,7 @@ data class Coord(val row: Int, val col: Int) {
 
     fun up() = Coord(row - 1, col)
     fun down() = Coord(row + 1, col)
+    fun downN(n: Int = 1) = Coord(row  + n, col)
     fun left() = Coord(row, col - 1)
     fun right() = Coord(row, col + 1)
 
