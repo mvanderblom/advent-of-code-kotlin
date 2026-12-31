@@ -8,9 +8,10 @@ data class Coord(val row: Int, val col: Int) {
     fun getNeighbours() = listOf(up(), right(), down(), left())
 
     fun up() = Coord(row - 1, col)
-    fun down() = Coord(row + 1, col)
-    fun downN(n: Int = 1) = Coord(row  + n, col)
-    fun left() = Coord(row, col - 1)
+    fun down() = downN(1)
+    fun downN(n: Int) = Coord(row  + n, col)
+    fun left() = leftN(1)
+    fun leftN(n: Int) = Coord(row, col - n)
     fun right() = Coord(row, col + 1)
 
     fun isWithIn(grid: DataGrid) =
