@@ -55,7 +55,7 @@ class Day03 : AbstractDay() {
         val grid = DataGrid(input)
         val allTrees = grid.findAll(TREE)
         return allTrees
-            .filter { c: Coord -> c.col != grid.width - 1 && c.row != grid.height - 1 }
+            .filter { (val row, val col): Coord -> col != grid.width - 1 && row != grid.height - 1 }
             .sumOf { topLeft ->
                 allTrees
                     .filter { topRight -> condition(topLeft, topRight) }
